@@ -1,5 +1,5 @@
 
-# Proyecto de Automatización de Pruebas WEB
+# Trabajo 2 de Automatización de Pruebas WEB
 
 ## Descripción
 
